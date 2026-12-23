@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alger, la météo en direct</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;500&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero" id="hero">
+    <div class="orb" id="orb" aria-hidden="true"></div>
+    <div class="water" id="water" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="city">Alger, 36.75° N 3.06° E</p>
+      <h1 class="temp"><span id="temp">--</span><sup>°C</sup></h1>
+      <p class="hum">L’air contient <strong id="hum">--</strong> % d’humidité</p>
+      <p class="updated" id="time">Chargement de la dernière mesure…</p>
+      <button id="fetchBtn" class="ping"><span class="ring"></span>Fetch Now</button>
+      <p id="status" role="status"></p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Les dernières 24 heures</h2>
+      <p class="lead" id="summary"></p>
+      <div class="legend"><span class="k-temp">Température</span><span class="k-hum">Humidité</span></div>
+      <div id="chart" class="chart"></div>
+    </section>
+
+    <section>
+      <h2>Journal de la station</h2>
+      <p class="lead" id="count"></p>
+      <div class="log" id="log"></div>
+    </section>
+  </main>
+  <footer>Données Open-Meteo, collectées chaque heure par la station.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
